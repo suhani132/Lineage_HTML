@@ -1,1 +1,10 @@
 # Lineage_HTML
+
+Unzip the folder.
+Open a terminal / Command Prompt inside the folder and install the requirement:
+bash
+pip install openpyxl
+Run the application pointing to the Excel file:
+bash
+python serve.py "path\to\STM_MVP_SOURCES.xlsx"
+Open any browser at: http://localhost:8765
