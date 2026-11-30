@@ -8,3 +8,6 @@
   
   python serve.py "path\to\STM_MVP_SOURCES.xlsx"
 * Open any browser at: http://localhost:8765
+
+* at line 20 in serve.py edit the path as per the path of your exel file.
+  
